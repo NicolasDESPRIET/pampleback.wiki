@@ -1,4 +1,4 @@
  ## Roles
-Product owner (PO) :
-Scrum master :
-Developpers : 
+Product owner (PO)
+Scrum master 
+Developpers 
